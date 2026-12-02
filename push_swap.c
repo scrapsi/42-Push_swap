@@ -6,11 +6,9 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 13:17:53 by baantoin          #+#    #+#             */
-/*   Updated: 2026/12/02 13:39:00 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/12/02 16:09:24 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include"../header/libft.h"
 
 #include <stdio.h>
 

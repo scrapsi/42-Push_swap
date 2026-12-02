@@ -6,7 +6,7 @@
 #    By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/13 14:42:30 by baantoin          #+#    #+#              #
-#    Updated: 2026/12/02 13:35:25 by baantoin         ###   ########.fr        #
+#    Updated: 2026/12/02 16:09:41 by baantoin         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -16,16 +16,14 @@ CC = cc
 
 CFLAGS = -Wall -Wextra -Werror
 
-ARCHIVE = -L./archive -lft
-
-SRC = src/push_swap.c
+SRC = push_swap.c
 
 SRCS = $(SRC)
 
 OBJS = $(SRCS:.c=.o)
 
 all:
-	$(CC) $(CFLAGS) $(SRCS) $(ARCHIVE) -o push_swap
+	$(CC) $(CFLAGS) $(SRCS) -o push_swap
 
 %.o: %.c libft.h
 	$(CC) $(CFLAGS) -c $< -o $@
